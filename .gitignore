@@ -33,3 +33,6 @@ dist/
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# for zip file
+*.zip
