@@ -21,6 +21,7 @@ htmlcov/
 build/
 dist/
 *.egg-info/
+*.zip
 
 # Local environment and editor files
 .env
