@@ -1,0 +1,4 @@
+Line 1: File Reader with exception handling task 6
+Line 2: Handled exception file not found
+Line 3: and permission error
+Line 4: super
